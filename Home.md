@@ -1,0 +1,1 @@
+[Project Proposal Making Public Data of GoKP Accessible Through a Conversational AI Repository.docx](https://github.com/user-attachments/files/21593649/Project.Proposal.Making.Public.Data.of.GoKP.Accessible.Through.a.Conversational.AI.Repository.docx)
